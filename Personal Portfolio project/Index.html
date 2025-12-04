@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kartik Sharma — PlayStation Minimal Portfolio (Aurora)</title>
+
+  <!-- link to CSS -->
+  <link rel="stylesheet" href="Styles.css">
+</head>
+
+<body>
+
+  <!-- Boot loader -->
+  <div id="boot" class="boot">
+    <div class="boot-glow"></div>
+    <div class="boot-logo">KS</div>
+  </div>
+
+  <!-- Aurora wallpaper -->
+  <div class="bg-wrap">
+    <canvas id="aurora-canvas"></canvas>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- header -->
+  <header class="header">
+    <div class="brand">
+      <div class="logo-plate">KS</div>
+      <div class="brand-text">
+        <div class="name">Kartik Sharma</div>
+        <div class="role">Full Stack Developer • B.Tech CSE</div>
+      </div>
+    </div>
+
+    <nav class="top-nav">
+      <!-- top-nav buttons -->
+      
+      <a class="nav-btn outline" href="Kartik_Resume[1].docx" target="_blank" rel="noopener">Resume</a>
+      <button id="themeToggle" class="theme-toggle" title="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <!-- PS5 Intro -->
+  <div id="ps5-intro" class="ps5-intro" aria-hidden="false">
+    <div class="intro-content" role="button" tabindex="0" aria-label="Enter site">
+      <h1 class="intro-title">Hi, Kartik this side</h1>
+      <h2 class="intro-role">Full Stack Web Developer</h2>
+    </div>
+    <div class="intro-wave" aria-hidden="true"></div>
+  </div>
+
+  <!-- SPA root -->
+  <main id="spa-root" class="spa-root" aria-live="polite">
+
+    <!-- PAGE: HOME -->
+    <section id="page-home" class="spa-page">
+      <div class="page-inner">
+        <h3 class="eyebrow">Hello</h3>
+        <h1 class="hero">I build fast, useful & beautiful web apps</h1>
+        <p class="lead">
+          I’m Kartik — a full-stack web developer who turns ideas into polished products.
+          I write reliable backends with <strong>Python</strong>, craft responsive frontends with
+          <strong>HTML · CSS · React</strong>, and connect data using <strong>Firebase & SQL</strong>.
+        </p>
+
+        <div class="home-actions" style="margin-top:18px;">
+          <!-- icon buttons (keeps the PlayStation feel) -->
+          <a class="btn" data-target="projects" role="button" title="Projects">
+            <!-- projects icon (filled) -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="opacity:.95">
+              <path d="M4 3h7v7H4V3zm0 11h7v7H4v-7zM13 3h7v7h-7V3zm0 11h7v7h-7v-7z"/>
+            </svg>
+            Projects
+          </a>
+
+          <a class="btn ghost" data-target="contact" role="button" title="Contact">
+            <!-- mail icon (filled) -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="opacity:.95">
+              <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            Contact
+          </a>
+        </div>
+
+        <div class="skill-row" style="margin-top:18px;">
+          <span>Python</span><span>Django/FastAPI</span><span>React.js</span><span>HTML / CSS</span>
+          <span>JavaScript</span><span>Firebase</span><span>SQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: ABOUT -->
+    <section id="page-about" class="spa-page" hidden>
+  <div class="about-wrapper">
+
+    <div class="about-header">
+      <h2 class="about-title">Who I Am</h2>
+      <p class="about-sub">
+        I'm <span>Kartik Sharma</span> — a Full Stack Developer passionate about clean UI, efficient backend systems, and
+        building digital experiences that feel smooth and intentional.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- CARD: Bio -->
+      <div class="about-card">
+        <h3>Bio</h3>
+        <p>
+          I’m currently pursuing <strong>B.Tech in CSE</strong> at Galgotias University.
+          I love turning ideas into functional, visually appealing products.  
+          When I’m not coding, I'm learning new frameworks or designing interactive UI elements.
+        </p>
+      </div>
+
+      <!-- CARD: Skills -->
+      <div class="about-card">
+        <h3>Core Skills</h3>
+        <ul class="about-list">
+          <li>Full Stack Development</li>
+          <li>React, Node.js</li>
+          <li>MongoDB, SQL</li>
+          <li>UI/UX Design & Animations</li>
+          <li>BACKEND:Python</li>
+          
+        </ul>
+      </div>
+
+      <!-- CARD: Education -->
+      <div class="about-card">
+        <h3>Education</h3>
+        <ul class="about-list">
+          <li>B.Tech — CSE (CGPA: 8.55)</li>
+          <li>Class XII — St. Don Bosco — 75%</li>
+          <li>Class X — St. Don Bosco — 90%</li>
+        </ul>
+      </div>
+
+      <!-- CARD: Experience -->
+      <div class="about-card">
+        <h3>Experience</h3>
+        <ul class="about-list">
+          <li>Full Stack — WipeWell Store (Feb 2025 - Apr 2025)</li>
+          <li>Design & Marketing — GRP Marbles (Jul 2025 - Aug 2025)</li>
+          <li>Full Stack — FarmSmart (Aug 2025 - Sep 2025)</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- PAGE: PROJECTS -->
+    <section id="page-projects" class="spa-page" hidden>
+      <div class="page-inner page-projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-project="wipewell" tabindex="0">
+            <img src="" alt="WipeWell">
+            <h4>WipeWell Store</h4>
+            <p>Responsive e-commerce front-end & UI systems.</p>
+          </article>
+
+          <article class="project-card" data-project="farmsmart" tabindex="0">
+            <img src="assets/projects/farmsmart.png" alt="Farm Smart">
+            <h4>Farm Smart</h4>
+            <p>Crop recommendations by soil & pH — simple, localized advice.</p>
+          </article>
+
+          <article class="project-card" data-project="jobfinder" tabindex="0">
+            <img src="assets/projects/jobfinder.png" alt="JobFinder">
+            <h4>JobFinder AI</h4>
+            <p>Smart search & saved jobs with helpful filters.</p>
+          </article>
+
+          <article class="project-card" data-project="chatsphere" tabindex="0">
+            <img src="assets/projects/chatsphere.png" alt="ChatSphere">
+            <h4>ChatSphere</h4>
+            <p>Real-time chat with typing indicators and presence states.</p>
+          </article>
+
+          <!-- EV Recharge Bunk -->
+        <!-- EV Recharge Bunk -->
+<article class="project-card" data-project="evreserve">
+  <img src="assets/projects/evbunk.png" alt="EV Recharge Bunk screenshot">
+  <h4>EV Recharge Bunk</h4>
+  <p>Location-based EV charging station locator with Google Maps integration.</p>
+</article>
+
+<!-- Super Mall Management System -->
+<article class="project-card" data-project="supermall">
+  <img src="assets/projects/mall.png" alt="Mall management screenshot">
+  <h4>Super Mall Management System</h4>
+  <p>Full mall admin system with tenants, inventory, payments & dashboards.</p>
+</article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE: CONTACT -->
+    <section id="page-contact" class="spa-page" hidden>
+  <div class="page-inner contact-wrapper">
+
+    <h2 class="contact-title">Let’s Build Something Together</h2>
+    <p class="contact-sub">
+      Have an idea, project, or collaboration in mind?  
+      I’m always open to discussing new opportunities.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- LEFT INFO -->
+      <div class="contact-info info-card holo">
+        <h3>Connect With Me</h3>
+        <p>I usually reply within a few hours.</p>
+
+        <div class="info-item">
+          <span class="info-icon">📧</span>
+          <span class="info-text">ks2956484@gmail.com</span>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <span class="info-text">India • Available Worldwide</span>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">💼</span>
+          <span class="info-text">Freelance & Full-time Roles</span>
+        </div>
+
+        <div class="social-row">
+          <a href="#" class="social-icon">💼</a>
+          <a href="#" class="social-icon">🐙</a>
+          <a href="#" class="social-icon">🔗</a>
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <form class="contact-form holo">
+        <label>Name</label>
+        <input type="text" placeholder="Your Name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Your Email" required>
+
+        <label>Message</label>
+        <textarea placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn contact-btn">Send Message</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+
+
+  <!-- bottom Dock (PlayStation-style filled icons, Option A1) -->
+  <div class="dock" role="navigation" aria-label="Dock">
+    <button class="dock-icon" data-target="home" title="Home" aria-label="Home">
+      <svg viewBox="0 0 24 24" class="dock-svg" fill="currentColor"><path d="M3 11.5L12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-8.5z"/></svg>
+    </button>
+
+    <button class="dock-icon" data-target="about" title="About" aria-label="About">
+      <svg viewBox="0 0 24 24" class="dock-svg" fill="currentColor"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 5.5V22h18v-2.5c0-3-4-5.5-9-5.5z"/></svg>
+    </button>
+
+    <button class="dock-icon" data-target="projects" title="Projects" aria-label="Projects">
+      <svg viewBox="0 0 24 24" class="dock-svg" fill="currentColor"><path d="M4 3h7v7H4V3zm0 11h7v7H4v-7zM13 3h7v7h-7V3zm0 11h7v7h-7v-7z"/></svg>
+    </button>
+
+    <button class="dock-icon" data-target="contact" title="Contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24" class="dock-svg" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+    </button>
+
+    <a class="dock-icon" href="Kartik_Resume[1].docx" target="_blank" rel="noopener" title="Resume" aria-label="Resume">
+      <svg viewBox="0 0 24 24" class="dock-svg" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12V8l-6-6zM8 18v-2h8v2H8zM8 14v-2h8v2H8zM8 10V8h5v2H8z"/></svg>
+    </a>
+  </div>
+  <section id="page-projects" class="spa-page projects-page" hidden>
+
+
+  <footer class="footer">
+    <small>© <span id="year"></span> Kartik Sharma</small>
+  </footer>
+
+  <!-- script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
